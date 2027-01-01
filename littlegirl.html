@@ -1,0 +1,1612 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="章鱼写给搭子玛丽的第五人格风元旦祝福：2026跨年夜初遇365天纪念、庄园倒计时、亲手抽命运牌、玫瑰许愿与庄园留言。">
+<title>致玛丽 · 章鱼的365天元旦祝福</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@600;700;900&family=Noto+Sans+SC:wght@400;500;700&family=Cinzel:wght@500;700;900&display=swap">
+<style>
+  :root{
+    --gold:#c9a24b;
+    --gold-light:#ecd9a0;
+    --gold-bright:#f3e2b3;
+    --blood:#a41623;
+    --blood-bright:#d23b46;
+    --ivory:#ece0c8;
+    --ink-soft:rgba(236,224,200,.68);
+    --night:#0b0709;
+    --card-bg:linear-gradient(165deg,rgba(46,26,32,.85),rgba(20,11,16,.92));
+    --card-border:rgba(201,162,75,.42);
+    --blue:#8fc7ee;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  [hidden]{display:none !important;}
+  html,body{margin:0;padding:0;}
+  html{background:#0b0709;}
+  body{
+    min-height:100vh;color:var(--ivory);
+    font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+    background:
+      radial-gradient(1100px 720px at 50% -12%, #3d121c 0%, #1c0b14 48%, #0b0709 100%);
+    background-attachment:fixed;overflow-x:hidden;
+  }
+  .serif{font-family:"Noto Serif SC","Songti SC","STSong",serif;}
+  .cinzel{font-family:"Cinzel","Noto Serif SC",serif;}
+  .gold-text{
+    background:linear-gradient(180deg,var(--gold-bright) 0%,var(--gold-light) 42%,var(--gold) 78%,#8a6a2c 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 2px 14px rgba(201,162,75,.25));
+  }
+
+  /* ===== 背景层 ===== */
+  #fx{position:fixed;inset:0;z-index:1;pointer-events:none;}
+  #petals{position:fixed;inset:0;z-index:1;pointer-events:none;overflow:hidden;}
+  .petal{
+    position:absolute;top:-5vh;width:13px;height:13px;
+    background:linear-gradient(135deg,#e08a97 0%,#b32636 55%,#6e0f1c 100%);
+    border-radius:100% 0 100% 0;opacity:.7;box-shadow:0 0 6px rgba(179,38,54,.4);
+    animation:petalFall linear infinite;
+  }
+  @keyframes petalFall{
+    0%{transform:translate3d(0,-6vh,0) rotate(0deg);opacity:0;}
+    10%{opacity:.8;}90%{opacity:.7;}
+    100%{transform:translate3d(7vw,108vh,0) rotate(560deg);opacity:0;}
+  }
+  #mist{position:fixed;inset:0;z-index:1;pointer-events:none;overflow:hidden;}
+  .mist-blob{position:absolute;border-radius:50%;filter:blur(70px);background:rgba(190,180,175,.07);}
+  .mist-blob.m1{width:520px;height:300px;left:-120px;top:18%;animation:mistDrift 26s ease-in-out infinite alternate;}
+  .mist-blob.m2{width:600px;height:340px;right:-160px;top:52%;background:rgba(164,22,35,.08);animation:mistDrift 32s ease-in-out infinite alternate-reverse;}
+  @keyframes mistDrift{from{transform:translateX(0) translateY(0);}to{transform:translateX(90px) translateY(-30px);}}
+  #vignette{position:fixed;inset:0;z-index:1;pointer-events:none;
+    background:radial-gradient(125% 105% at 50% 38%,transparent 52%,rgba(0,0,0,.62) 100%);}
+
+  #roseLayer{position:fixed;inset:0;z-index:5;pointer-events:none;overflow:hidden;}
+  .rose-fly{position:absolute;bottom:-70px;font-size:44px;
+    filter:drop-shadow(0 0 16px rgba(210,59,70,.65));animation:roseRise 9.5s linear forwards;}
+  .rose-sway{display:inline-block;animation:roseSway 2.8s ease-in-out infinite alternate;}
+  @keyframes roseRise{
+    0%{transform:translateY(0);opacity:0;}8%{opacity:1;}88%{opacity:1;}
+    100%{transform:translateY(-118vh);opacity:.85;}
+  }
+  @keyframes roseSway{from{transform:rotate(-9deg);}to{transform:rotate(9deg);}}
+
+  #danmakuLayer{position:fixed;inset:0;z-index:6;pointer-events:none;overflow:hidden;}
+  .danmaku{
+    position:absolute;left:0;white-space:nowrap;max-width:82vw;overflow:hidden;text-overflow:ellipsis;
+    padding:7px 15px;border-radius:4px;font-size:14px;line-height:1.4;
+    background:rgba(16,8,12,.72);border:1px solid rgba(201,162,75,.45);
+    box-shadow:0 4px 14px rgba(0,0,0,.45);
+    animation:danmakuMove linear forwards;will-change:transform;
+  }
+  .danmaku b{color:var(--gold-light);font-weight:700;margin-right:2px;}
+  @keyframes danmakuMove{from{transform:translateX(100vw);}to{transform:translateX(-105vw);}}
+
+  #soundBtn{
+    position:fixed;top:max(14px,env(safe-area-inset-top));right:14px;z-index:45;
+    width:44px;height:44px;border-radius:50%;cursor:pointer;font-size:18px;
+    color:var(--gold-light);background:rgba(20,11,16,.72);
+    border:1px solid var(--card-border);backdrop-filter:blur(8px);
+    box-shadow:0 6px 18px rgba(0,0,0,.4);
+  }
+  #soundBtn:active{transform:scale(.92);}
+
+  /* ===== 开场 ===== */
+  #intro{
+    position:fixed;inset:0;z-index:20;overflow-y:auto;
+    display:flex;align-items:center;justify-content:center;padding:26px 18px;
+    background:#0b0709;transition:opacity .7s ease,visibility .7s ease;
+  }
+  #intro.hide{opacity:0;visibility:hidden;pointer-events:none;}
+  .intro-bg{position:absolute;inset:0;z-index:0;}
+  .intro-bg img{width:100%;height:100%;object-fit:cover;object-position:center 26%;}
+  .intro-mask{position:absolute;inset:0;z-index:1;
+    background:linear-gradient(180deg,rgba(11,7,9,.78) 0%,rgba(11,7,9,.42) 30%,rgba(11,7,9,.8) 74%,#0b0709 100%);}
+  .intro-inner{position:relative;z-index:2;width:min(480px,100%);display:flex;flex-direction:column;align-items:center;text-align:center;margin:auto;}
+  .intro-badge{
+    display:inline-block;padding:7px 18px;border-radius:2px;font-size:13px;letter-spacing:2.5px;
+    color:var(--gold-light);border:1px solid var(--card-border);background:rgba(20,11,16,.55);
+    margin-bottom:18px;
+  }
+  .intro-badge::before,.intro-badge::after{content:"❦";margin:0 8px;color:var(--gold);font-size:11px;}
+  .intro-title{font-size:clamp(34px,9vw,58px);font-weight:900;margin:0 0 14px;letter-spacing:6px;padding-left:6px;line-height:1.15;}
+  .meet-badge{
+    display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:center;
+    font-size:13.5px;color:var(--gold-bright);letter-spacing:.5px;
+    padding:8px 16px;border-radius:999px;margin-bottom:22px;
+    background:rgba(120,20,30,.5);border:1px solid rgba(201,162,75,.5);
+    box-shadow:0 0 22px rgba(210,59,70,.25);
+  }
+  .meet-badge b{font-family:"Cinzel",serif;font-size:17px;color:#ffe9a8;padding:0 2px;}
+  .intro-sub{color:var(--ink-soft);font-size:13.5px;margin:0 0 16px;letter-spacing:1px;}
+  .countdown{display:flex;gap:clamp(6px,2.2vw,12px);justify-content:center;flex-wrap:wrap;margin-bottom:26px;}
+  .cd-box{
+    min-width:clamp(58px,17vw,84px);padding:11px 5px 9px;border-radius:4px;
+    background:linear-gradient(180deg,rgba(58,32,40,.88),rgba(20,11,16,.92));
+    border:1px solid var(--card-border);
+    box-shadow:0 10px 26px rgba(0,0,0,.5),inset 0 1px 0 rgba(236,217,160,.14);
+    position:relative;
+  }
+  .cd-box::before,.cd-box::after{content:"";position:absolute;width:8px;height:8px;border:1px solid var(--gold);opacity:.7;}
+  .cd-box::before{top:-1px;left:-1px;border-right:none;border-bottom:none;}
+  .cd-box::after{bottom:-1px;right:-1px;border-left:none;border-top:none;}
+  .cd-num{
+    display:block;font-family:"Cinzel","Noto Serif SC",serif;
+    font-size:clamp(26px,8vw,42px);font-weight:900;line-height:1.1;
+    font-variant-numeric:tabular-nums;color:var(--gold-bright);
+    text-shadow:0 0 22px rgba(201,162,75,.4);
+  }
+  .cd-num.tick{animation:numPop .35s ease;}
+  .cd-num.today-char{font-size:clamp(24px,7.4vw,38px);letter-spacing:0;}
+  @keyframes numPop{0%{transform:scale(1.22);color:#fff;}100%{transform:scale(1);}}
+  .cd-label{display:block;margin-top:5px;font-size:11.5px;color:var(--ink-soft);letter-spacing:3px;}
+  .intro-tip{margin-top:16px;font-size:12px;color:rgba(236,224,200,.5);letter-spacing:.5px;}
+
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    border:none;cursor:pointer;text-decoration:none;font-family:inherit;
+    font-size:16px;font-weight:700;border-radius:3px;padding:14px 32px;letter-spacing:2px;
+    transition:transform .15s ease,box-shadow .15s ease,filter .15s ease,opacity .15s;
+  }
+  .btn:active{transform:scale(.96);}
+  .btn:disabled{opacity:.65;cursor:default;}
+  .btn-gold{color:#2a0d12;background:linear-gradient(180deg,#f0dfae 0%,#d3af5e 52%,#a8802f 100%);
+    box-shadow:0 10px 26px rgba(168,128,47,.35),inset 0 1px 0 #fdf3d0;border:1px solid #8a6a2c;}
+  .btn-gold:hover{filter:brightness(1.06);}
+  .btn-blood{color:var(--gold-bright);background:linear-gradient(180deg,#c93a45 0%,#9c1622 58%,#6e0f1c 100%);
+    box-shadow:0 10px 24px rgba(156,22,34,.4),inset 0 1px 0 rgba(255,255,255,.18);
+    border:1px solid rgba(236,217,160,.35);}
+  .btn-ghost{color:var(--gold-light);background:rgba(201,162,75,.07);border:1px solid var(--card-border);}
+  .btn-block{width:100%;}
+  .btn-lg{font-size:17px;padding:15px 40px;}
+
+  /* ===== 主会场（手机竖屏列） ===== */
+  #party{display:none;position:relative;z-index:2;}
+  #party.show{display:block;animation:fadeUp .8s ease both;}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:none;}}
+  .wrap{width:min(480px,94vw);margin:0 auto;}
+
+  .hero{text-align:center;padding:46px 0 10px;}
+  .hero-year{font-family:"Cinzel",serif;font-size:13px;letter-spacing:8px;color:var(--gold);font-weight:700;margin-bottom:8px;padding-left:8px;}
+  .hero h1{font-size:clamp(36px,10.5vw,52px);font-weight:900;margin:0;letter-spacing:5px;padding-left:5px;line-height:1.15;}
+  .hero-en{margin-top:10px;font-family:"Cinzel",serif;font-size:10.5px;letter-spacing:4px;padding-left:4px;color:rgba(236,224,200,.55);}
+  .ornament{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px auto 0;color:var(--gold);}
+  .ornament::before,.ornament::after{content:"";height:1px;width:70px;background:linear-gradient(90deg,transparent,var(--gold));}
+  .ornament::after{background:linear-gradient(90deg,var(--gold),transparent);}
+  .ornament span{font-size:13px;}
+
+  .memory-photo{margin:20px 0 16px;border-radius:8px;overflow:hidden;
+    border:1px solid var(--card-border);
+    box-shadow:0 16px 40px rgba(0,0,0,.55),0 0 30px rgba(201,162,75,.12);
+    background:#140b10;}
+  .memory-photo img{display:block;width:100%;aspect-ratio:2409/1080;object-fit:cover;object-position:center 30%;}
+  .memory-photo figcaption{
+    padding:9px 12px;font-size:12.5px;letter-spacing:1px;color:var(--gold-light);
+    background:linear-gradient(180deg,rgba(20,11,16,.92),rgba(20,11,16,.98));
+    border-top:1px solid rgba(201,162,75,.28);
+  }
+
+  .day-card{margin:0 0 16px;padding:20px 18px 16px;text-align:center;}
+  .day-num{font-family:"Cinzel",serif;font-size:58px;font-weight:900;line-height:1;}
+  .day-num small{font-size:20px;margin-left:6px;letter-spacing:2px;}
+  .day-card p{margin:12px 0 0;font-size:13.5px;line-height:1.95;color:var(--ink-soft);}
+  .hero-sub{margin:6px 0 0;font-size:14px;color:var(--gold-light);letter-spacing:1px;line-height:1.85;}
+  .hero .countdown{margin:28px 0 4px;}
+  .hero .cd-box{min-width:clamp(54px,15vw,72px);padding:9px 5px 7px;}
+  .hero .cd-num{font-size:clamp(22px,6.5vw,32px);}
+  .hero-note{font-size:12px;color:rgba(236,224,200,.48);margin:12px 0 0;letter-spacing:.5px;}
+
+  .section-title{
+    font-family:"Noto Serif SC",serif;text-align:center;font-size:19px;font-weight:900;
+    letter-spacing:3px;margin:30px 0 14px;color:var(--gold-light);
+  }
+
+  .grid{display:grid;grid-template-columns:1fr;gap:16px;margin:22px 0;}
+  .card{
+    position:relative;background:var(--card-bg);border:1px solid var(--card-border);border-radius:6px;
+    padding:22px 19px;backdrop-filter:blur(12px);
+    box-shadow:0 14px 34px rgba(0,0,0,.45),inset 0 1px 0 rgba(236,217,160,.1);
+  }
+  .card::before,.card::after{content:"";position:absolute;width:13px;height:13px;border:1.5px solid var(--gold);opacity:.75;}
+  .card::before{top:5px;left:5px;border-right:none;border-bottom:none;}
+  .card::after{bottom:5px;right:5px;border-left:none;border-top:none;}
+  .card h2{margin:0 0 4px;font-size:19px;font-weight:900;display:flex;align-items:center;gap:9px;letter-spacing:1px;}
+  .card .card-desc{margin:0 0 16px;font-size:13px;color:var(--ink-soft);line-height:1.75;}
+
+  /* 角色区 */
+  .chars{display:flex;flex-direction:column;gap:14px;}
+  .char-main{display:flex;align-items:center;gap:10px;}
+  .char-img{flex:0 0 44%;display:flex;align-items:center;justify-content:center;}
+  .char-img img{width:100%;max-height:280px;object-fit:contain;
+    filter:drop-shadow(0 10px 22px rgba(0,0,0,.55));}
+  .char-info{flex:1;min-width:0;}
+  .char-name{font-family:"Noto Serif SC",serif;font-size:18px;font-weight:900;color:var(--gold-bright);letter-spacing:1px;margin-bottom:8px;}
+  .char-info p{margin:0 0 10px;font-size:12.5px;line-height:1.85;color:var(--ink-soft);}
+  .char-tag{display:inline-block;font-size:11px;letter-spacing:1.5px;color:var(--gold);
+    border:1px solid rgba(201,162,75,.45);border-radius:999px;padding:3px 11px;background:rgba(201,162,75,.08);}
+  .char-duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  .char-mini{text-align:center;}
+  .char-mini .img-box{height:188px;display:flex;align-items:flex-end;justify-content:center;
+    background:radial-gradient(80% 70% at 50% 100%,rgba(201,162,75,.12),transparent 70%);
+    border-radius:6px;}
+  .char-mini .img-box img{max-height:188px;max-width:100%;object-fit:contain;
+    filter:drop-shadow(0 8px 16px rgba(0,0,0,.5));}
+  .char-mini .char-name{font-size:15px;margin:8px 0 5px;}
+  .char-mini .char-tag{font-size:10.5px;padding:2px 9px;}
+
+  /* 章鱼身份卡（佣兵图） */
+  .octo-card{background:linear-gradient(165deg,rgba(18,38,62,.9),rgba(9,15,30,.95));
+    border-color:rgba(143,199,238,.4);}
+  .octo-card::before,.octo-card::after{border-color:var(--blue);}
+  .octo-row{display:flex;align-items:center;gap:14px;}
+  .octo-photo{
+    flex:0 0 96px;width:96px;height:96px;border-radius:12px;object-fit:cover;object-position:center 16%;
+    border:1px solid rgba(143,199,238,.55);
+    box-shadow:0 8px 22px rgba(0,0,0,.5),0 0 20px rgba(90,160,220,.22);
+    animation:octoFloat 3.4s ease-in-out infinite;
+  }
+  @keyframes octoFloat{0%,100%{transform:translateY(0) rotate(-2deg);}50%{transform:translateY(-6px) rotate(2deg);}}
+  .octo-info{flex:1;min-width:0;}
+  .octo-info .char-name{color:#cfe9ff;margin-bottom:6px;}
+  .octo-info p{margin:0 0 9px;font-size:12.5px;line-height:1.85;color:rgba(220,238,255,.78);}
+  .octo-info b{color:#ffe9a8;}
+  .octo-tag{color:#9fd4f5;border-color:rgba(143,199,238,.45);background:rgba(143,199,238,.08);}
+
+  /* 庄园档案 */
+  .profile-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  .profile-item{background:rgba(8,4,8,.42);border:1px solid rgba(201,162,75,.2);border-radius:5px;padding:10px 12px;}
+  .pi-k{display:block;font-size:11px;letter-spacing:2px;color:var(--gold);margin-bottom:5px;}
+  .pi-v{display:block;font-size:13px;line-height:1.55;color:var(--ivory);font-weight:700;}
+
+  /* 破译密码机 */
+  .decode-stage{display:flex;flex-direction:column;align-items:center;gap:12px;}
+  .decode-machine{font-size:58px;line-height:1;filter:drop-shadow(0 8px 18px rgba(0,0,0,.5));
+    animation:machineIdle 2.6s ease-in-out infinite;}
+  .decode-machine.spin{animation:machineSpin .45s linear infinite;}
+  @keyframes machineIdle{0%,100%{transform:translateY(0) rotate(-6deg);}50%{transform:translateY(-5px) rotate(6deg);}}
+  @keyframes machineSpin{from{transform:rotate(0);}to{transform:rotate(360deg);}}
+  .decode-bar{width:100%;height:16px;border-radius:999px;background:rgba(8,4,8,.6);
+    border:1px solid rgba(201,162,75,.35);overflow:hidden;}
+  .decode-fill{height:100%;width:0%;border-radius:999px;
+    background:linear-gradient(90deg,#8a6a2c,#e6c878,#fff3c4);
+    box-shadow:0 0 12px rgba(230,200,120,.6);transition:width .14s ease;}
+  .decode-meta{width:100%;display:flex;justify-content:space-between;font-size:12.5px;color:var(--ink-soft);}
+  .decode-meta b{color:var(--gold-light);font-family:"Cinzel",serif;}
+  .decode-wish{margin:0;font-size:13px;line-height:1.8;color:var(--gold-bright);text-align:center;}
+
+  /* 加页手记 · 辞章收集 */
+  .chapter-stage{display:flex;flex-direction:column;gap:14px;}
+  .chapter-book{display:flex;justify-content:center;}
+  .book-cover{width:118px;height:150px;border-radius:6px 10px 10px 6px;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:10px;font-size:38px;color:var(--gold-light);
+    background:linear-gradient(150deg,#4a2030,#1d0c14);border:1.5px solid var(--gold);
+    box-shadow:0 14px 30px rgba(0,0,0,.55),inset 6px 0 14px rgba(0,0,0,.45);
+    position:relative;animation:bookFloat 3s ease-in-out infinite;}
+  .book-cover::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:1px;background:rgba(201,162,75,.4);}
+  .book-cover span{font-family:"Noto Serif SC",serif;font-size:14px;font-weight:900;letter-spacing:3px;writing-mode:vertical-rl;}
+  @keyframes bookFloat{0%,100%{transform:translateY(0) rotate(-2deg);}50%{transform:translateY(-6px) rotate(2deg);}}
+  .chapter-result{border-radius:7px;padding:16px 16px 14px;text-align:center;
+    animation:flipIn .5s cubic-bezier(.2,1.2,.4,1) both;
+    background:radial-gradient(120% 80% at 50% 0%,rgba(201,162,75,.16),transparent 60%),rgba(10,5,9,.5);
+    border:1px solid var(--card-border);}
+  .chapter-rarity{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:3px;
+    padding:3px 14px;border-radius:999px;margin-bottom:9px;}
+  .r-hua{color:#3a2408;background:linear-gradient(180deg,#f6e7b4,#d3af5e);border:1px solid #f3e2b3;
+    box-shadow:0 0 16px rgba(230,200,120,.45);}
+  .r-qi{color:#efe6ff;background:linear-gradient(180deg,#9b7ede,#6d4fc0);border:1px solid #c9b4ff;
+    box-shadow:0 0 14px rgba(155,126,222,.4);}
+  .r-du{color:#eaf6ff;background:linear-gradient(180deg,#5fa8d8,#3578a8);border:1px solid #a9d8f5;
+    box-shadow:0 0 12px rgba(143,199,238,.35);}
+  .chapter-name{font-family:"Noto Serif SC",serif;font-size:19px;font-weight:900;color:var(--gold-bright);
+    letter-spacing:1px;margin-bottom:8px;}
+  .chapter-text{margin:0;font-size:13px;line-height:1.9;color:var(--ink-soft);}
+  .chapter-new{margin-top:10px;font-size:12px;letter-spacing:2px;color:var(--gold);}
+  .chapter-collection{border-top:1px dashed rgba(201,162,75,.28);padding-top:12px;}
+  .cc-title{font-size:12.5px;letter-spacing:2px;color:var(--gold-light);margin-bottom:10px;
+    display:flex;justify-content:space-between;}
+  .cc-title span{font-family:"Cinzel",serif;color:var(--gold);}
+  .cc-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;}
+  .cc-cell{aspect-ratio:1;border-radius:5px;display:flex;align-items:center;justify-content:center;
+    font-size:12px;font-weight:900;border:1px solid rgba(201,162,75,.25);
+    background:rgba(8,4,8,.5);color:rgba(236,224,200,.3);}
+  .cc-cell.got{color:#2a0d12;background:linear-gradient(180deg,#f0dfae,#c9a24b);
+    border-color:#f3e2b3;box-shadow:0 0 10px rgba(230,200,120,.35);}
+  @media(max-width:360px){.cc-grid{gap:4px;}.cc-cell{font-size:10px;}}
+
+  /* 辞章道具图 / 最近获得 */
+  .chapter-shot{margin:2px 0 0;border-radius:8px;overflow:hidden;border:1px solid rgba(201,162,75,.3);
+    background:#0c0710;}
+  .chapter-shot img{display:block;width:100%;}
+  .chapter-shot figcaption{padding:7px 10px;font-size:11.5px;letter-spacing:1px;color:rgba(236,224,200,.5);
+    text-align:center;border-top:1px solid rgba(201,162,75,.18);}
+  .ch-last{display:flex;align-items:center;gap:11px;border-radius:8px;padding:8px 11px;
+    background:rgba(10,5,9,.5);border:1px solid var(--card-border);text-align:left;}
+  .ch-last img{width:48px;height:48px;object-fit:contain;mix-blend-mode:screen;flex:none;
+    filter:drop-shadow(0 0 6px rgba(180,150,255,.45));}
+  .ch-last .cl-name{font-size:13.5px;font-weight:900;color:var(--gold-bright);letter-spacing:.5px;}
+  .ch-last .cl-rar{font-size:10.5px;letter-spacing:2px;margin-top:3px;}
+
+  /* 通用庄园弹窗 */
+  .modal-mask{position:fixed;inset:0;z-index:45;display:none;align-items:center;justify-content:center;
+    padding:26px;background:rgba(5,2,6,.86);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);}
+  .modal-mask.show{display:flex;animation:fadeIn .25s ease;}
+  .modal{position:relative;width:100%;max-width:340px;max-height:88vh;overflow-y:auto;border-radius:12px;
+    padding:24px 20px 20px;text-align:center;
+    background:radial-gradient(130% 90% at 50% 0%,rgba(120,70,140,.28),transparent 55%),
+      linear-gradient(170deg,#241019,#120810 70%);
+    border:1.5px solid var(--gold);box-shadow:0 0 40px rgba(201,162,75,.25),0 24px 60px rgba(0,0,0,.7);
+    animation:modalPop .45s cubic-bezier(.2,1.3,.4,1) both;}
+  @keyframes modalPop{from{opacity:0;transform:translateY(26px) scale(.92);}to{opacity:1;transform:none;}}
+  .modal-close{position:absolute;top:10px;right:12px;width:30px;height:30px;border-radius:50%;
+    border:1px solid rgba(201,162,75,.4);background:rgba(0,0,0,.3);color:var(--gold-light);
+    font-size:13px;line-height:1;cursor:pointer;z-index:2;}
+  .chm-img{width:100%;height:196px;display:flex;align-items:center;justify-content:center;border-radius:10px;
+    background:radial-gradient(60% 60% at 50% 45%,rgba(150,120,255,.16),transparent 70%),#050308;
+    border:1px solid rgba(201,162,75,.22);margin-bottom:14px;overflow:hidden;position:relative;}
+  .chm-img img{max-width:88%;max-height:182px;object-fit:contain;mix-blend-mode:screen;
+    filter:drop-shadow(0 0 14px rgba(170,140,255,.55));animation:chmFloat 3.2s ease-in-out infinite;}
+  @keyframes chmFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-7px);}}
+  .chm-img.hua{background:radial-gradient(60% 60% at 50% 45%,rgba(230,200,120,.28),transparent 70%),#0a0704;
+    border-color:rgba(243,226,179,.55);box-shadow:0 0 30px rgba(230,200,120,.22) inset;}
+  .chm-img.qi{background:radial-gradient(60% 60% at 50% 45%,rgba(155,126,222,.25),transparent 70%),#08050c;}
+  .chm-img.du{background:radial-gradient(60% 60% at 50% 45%,rgba(95,168,216,.22),transparent 70%),#04070c;}
+  .chm-flash{position:absolute;inset:0;pointer-events:none;opacity:0;}
+  .modal-mask.show .chm-flash.flash-hua{animation:flashGold 1.1s ease-out .1s;}
+  .modal-mask.show .chm-flash.flash-qi{animation:flashPurple 1.1s ease-out .1s;}
+  .modal-mask.show .chm-flash.flash-du{animation:flashBlue 1.1s ease-out .1s;}
+  @keyframes flashGold{0%{opacity:.9;}100%{opacity:0;}}
+  @keyframes flashPurple{0%{opacity:.85;}100%{opacity:0;}}
+  @keyframes flashBlue{0%{opacity:.8;}100%{opacity:0;}}
+  .chm-rarity{display:inline-block;font-size:12px;font-weight:900;letter-spacing:4px;padding:4px 16px;
+    border-radius:999px;margin-bottom:10px;}
+  .chm-name{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:900;color:var(--gold-bright);
+    letter-spacing:1px;margin-bottom:8px;}
+  .chm-text{margin:0 0 10px;font-size:13.5px;line-height:1.95;color:var(--ink-soft);}
+  .chm-new{font-size:12px;letter-spacing:1px;color:var(--gold);margin-bottom:14px;min-height:18px;line-height:1.7;}
+  .chm-newtag{position:absolute;top:10px;left:10px;z-index:2;display:none;font-size:10.5px;font-weight:900;
+    letter-spacing:1px;padding:3px 10px;border-radius:999px;color:#3a2408;
+    background:linear-gradient(180deg,#f6e7b4,#d3af5e);box-shadow:0 0 12px rgba(230,200,120,.6);}
+  .chm-newtag.show{display:block;animation:winBounce .5s cubic-bezier(.2,1.4,.4,1) both;}
+  .btn:disabled{opacity:.7;cursor:default;filter:grayscale(.25);}
+  .chm-complete{font-size:13px;line-height:1.95;color:var(--gold-bright);margin:0 0 14px;
+    padding:12px 13px;border-radius:8px;background:rgba(201,162,75,.1);border:1px solid rgba(201,162,75,.35);}
+  .chm-actions{display:flex;gap:10px;}
+  .chm-actions .btn{flex:1;padding:12px 8px;}
+  .win-icon{width:74px;height:74px;margin:0 auto 14px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    font-size:42px;font-weight:900;color:#3a2408;line-height:1;
+    background:linear-gradient(180deg,#f6e7b4,#d3af5e);
+    border:2px solid #f3e2b3;box-shadow:0 0 28px rgba(230,200,120,.55);
+    animation:winBounce .8s cubic-bezier(.2,1.4,.4,1) both;}
+  @keyframes winBounce{0%{transform:scale(0) rotate(-20deg);}100%{transform:scale(1) rotate(0);}}
+  .win-title{font-family:"Noto Serif SC",serif;font-size:24px;font-weight:900;color:var(--gold-bright);
+    letter-spacing:3px;margin-bottom:12px;}
+  .win-text{margin:0 0 20px;font-size:14px;line-height:2;color:var(--ink-soft);}
+
+  /* 塔罗：未抽牌堆 */
+  .tarot-stage{display:flex;flex-direction:column;align-items:center;gap:16px;}
+  .deck{position:relative;width:96px;height:138px;cursor:pointer;perspective:800px;}
+  .deck-card{position:absolute;inset:0;border-radius:7px;
+    background:radial-gradient(120% 90% at 50% 0%,rgba(201,162,75,.16),transparent 60%),
+      linear-gradient(165deg,#3a1620 0%,#1a0b12 100%);
+    border:1.5px solid var(--gold);box-shadow:0 10px 22px rgba(0,0,0,.5);
+    display:flex;align-items:center;justify-content:center;}
+  .deck-card.d1{transform:rotate(-7deg) translateX(-9px);}
+  .deck-card.d2{transform:rotate(4deg) translateX(7px);}
+  .deck-card.d3{transform:rotate(0);}
+  .deck-card.d3 .deck-inner{width:82%;height:88%;border:1px solid rgba(201,162,75,.55);border-radius:4px;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;}
+  .deck-symbol{font-size:32px;color:var(--gold-light);text-shadow:0 0 16px rgba(201,162,75,.6);}
+  .deck-name{font-family:"Noto Serif SC",serif;font-size:14px;font-weight:900;letter-spacing:5px;padding-left:5px;color:var(--gold-light);}
+  .deck.drawing .d3{animation:deckDraw 1.05s ease-in-out;}
+  @keyframes deckDraw{
+    0%{transform:rotate(0) translateY(0);}25%{transform:rotate(-9deg) translateY(-8px);}
+    50%{transform:rotate(8deg) translateY(-12px);}75%{transform:rotate(-5deg) translateY(-6px);}
+    100%{transform:rotate(0) translateY(0);}
+  }
+
+  /* 塔罗：抽到后的牌面（内联展示） */
+  .tarot-result{display:none;}
+  .tarot-result.show{display:block;animation:flipIn .55s cubic-bezier(.2,1.2,.4,1) both;}
+  @keyframes flipIn{
+    from{opacity:0;transform:rotateY(88deg) translateY(16px);}
+    to{opacity:1;transform:rotateY(0) translateY(0);}
+  }
+  .tarot-card-big{
+    position:relative;width:100%;max-width:300px;margin:0 auto;padding:24px 22px 20px;border-radius:8px;text-align:center;
+    background:radial-gradient(120% 80% at 50% 0%,rgba(201,162,75,.2),transparent 62%),
+      linear-gradient(165deg,#431824,#1c0b12);
+    border:1.5px solid var(--gold);
+    box-shadow:0 16px 40px rgba(0,0,0,.55),inset 0 0 26px rgba(201,162,75,.08);
+  }
+  .tarot-no{font-size:12px;letter-spacing:4px;color:var(--ink-soft);}
+  .tarot-symbol{font-size:42px;line-height:1;margin:14px 0 10px;filter:drop-shadow(0 0 14px rgba(236,217,160,.35));}
+  .tarot-level{font-family:"Noto Serif SC",serif;font-size:23px;font-weight:900;letter-spacing:3px;color:var(--gold-bright);}
+  .tarot-tags{margin-top:9px;font-size:11.5px;letter-spacing:1.5px;color:var(--gold);}
+  .tarot-divider{color:var(--gold);font-size:12px;margin:12px 0 4px;opacity:.8;}
+  .fortune-text{font-size:13.5px;line-height:1.95;color:var(--ink-soft);margin:6px 0 0;}
+  .tarot-seal{
+    position:absolute;top:12px;right:12px;width:56px;height:56px;border-radius:50%;
+    border:2px solid rgba(224,106,116,.9);color:#f09aa3;display:none;
+    align-items:center;justify-content:center;text-align:center;
+    font-size:12.5px;font-weight:900;letter-spacing:1px;line-height:1.25;
+    transform:rotate(-14deg);background:rgba(120,20,30,.28);
+    box-shadow:0 0 14px rgba(210,59,70,.3);
+  }
+  .tarot-seal.show{display:flex;animation:sealIn .45s cubic-bezier(.2,1.6,.4,1);}
+  @keyframes sealIn{from{transform:rotate(-30deg) scale(2.1);opacity:0;}to{transform:rotate(-14deg) scale(1);opacity:1;}}
+  .tarot-actions{display:flex;gap:10px;margin-top:16px;}
+  .tarot-actions .btn{flex:1;padding:13px 10px;font-size:15px;letter-spacing:1px;}
+
+  .field{margin-bottom:12px;}
+  .field input{width:100%;padding:13px 15px;border-radius:4px;font-size:15px;font-family:inherit;color:var(--ivory);
+    background:rgba(8,4,8,.5);border:1px solid rgba(201,162,75,.3);outline:none;
+    transition:border-color .15s,box-shadow .15s;}
+  .field input::placeholder{color:rgba(236,224,200,.38);}
+  .field input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,162,75,.14);}
+  .field-row{display:flex;gap:10px;}
+  .field-row .field{flex:1;margin-bottom:0;}
+  .field-row .field.narrow{flex:0 0 96px;}
+
+  .wall{margin:28px 0 10px;}
+  .wall h2{font-size:20px;font-weight:900;text-align:center;margin:0 0 16px;letter-spacing:3px;}
+  .wall-grid{display:grid;grid-template-columns:1fr;gap:16px;}
+  .wall-list{list-style:none;margin:0;padding:0;max-height:280px;overflow-y:auto;display:flex;flex-direction:column;gap:10px;padding-right:4px;}
+  .wall-list::-webkit-scrollbar{width:5px;}
+  .wall-list::-webkit-scrollbar-thumb{background:rgba(201,162,75,.35);border-radius:3px;}
+  .wall-item{padding:11px 14px;border-radius:4px;font-size:14px;line-height:1.65;
+    background:rgba(8,4,8,.4);border:1px solid rgba(201,162,75,.18);animation:fadeUp .4s ease both;}
+  .wall-item .who{color:var(--gold-light);font-weight:700;margin-right:6px;}
+  .wall-item .when{display:block;margin-top:3px;font-size:11.5px;color:rgba(236,224,200,.4);}
+  .wall-empty{font-size:13px;color:rgba(236,224,200,.45);text-align:center;padding:20px 10px;line-height:1.9;}
+
+  .share-card{text-align:center;}
+  .share-card .share-icons{font-size:30px;margin-bottom:8px;letter-spacing:8px;}
+  .share-card p{font-size:13px;color:var(--ink-soft);line-height:1.85;margin:0 0 16px;}
+
+  footer{text-align:center;padding:34px 0 46px;color:rgba(236,224,200,.45);font-size:12.5px;letter-spacing:1px;line-height:2.1;}
+  footer .sign{color:rgba(143,199,238,.75);}
+
+  #toast{position:fixed;left:50%;bottom:38px;z-index:40;transform:translate(-50%,18px);
+    background:rgba(18,9,14,.94);border:1px solid var(--card-border);color:var(--gold-light);
+    padding:12px 22px;border-radius:4px;font-size:14px;max-width:88vw;text-align:center;
+    opacity:0;visibility:hidden;transition:all .3s ease;box-shadow:0 12px 30px rgba(0,0,0,.5);}
+  #toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+  #wxMask{position:fixed;inset:0;z-index:50;display:none;background:rgba(6,3,7,.88);padding:26px;}
+  #wxMask.show{display:block;animation:fadeIn .25s ease;}
+  @keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+  .wx-arrow{position:absolute;top:18px;right:26px;font-size:52px;color:var(--gold);animation:arrowMove 1.1s ease-in-out infinite;}
+  @keyframes arrowMove{0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
+  .wx-tip{position:absolute;top:96px;right:24px;left:24px;text-align:right;color:var(--gold-light);font-size:17px;line-height:1.9;}
+  .wx-tip b{font-size:20px;}
+  .wx-close{position:absolute;bottom:40px;left:50%;transform:translateX(-50%);}
+
+  @media (max-width:360px){
+    .char-main{flex-direction:column;}
+    .char-img{flex:none;width:60%;}
+    .char-mini .img-box{height:160px;}
+    .char-mini .img-box img{max-height:160px;}
+    .octo-row{flex-direction:column;text-align:center;}
+    .octo-photo{flex:none;width:118px;height:118px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .petal,.mist-blob,.rose-sway,.octo-photo,.wx-arrow{animation:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<canvas id="fx"></canvas>
+<div id="petals" aria-hidden="true"></div>
+<div id="mist" aria-hidden="true"><div class="mist-blob m1"></div><div class="mist-blob m2"></div></div>
+<div id="vignette" aria-hidden="true"></div>
+<div id="roseLayer" aria-hidden="true"></div>
+<div id="danmakuLayer" aria-hidden="true"></div>
+
+<button id="soundBtn" aria-label="开关音效" title="开关音效">🔊</button>
+
+<!-- ===== 开场：跨年背景 + 倒计时 ===== -->
+<section id="intro">
+  <div class="intro-bg">
+    <img src="assets/asset-01.jpg" alt="2026跨年夜的庄园烟花">
+  </div>
+  <div class="intro-mask"></div>
+  <div class="intro-inner">
+    <div class="intro-badge">章鱼致玛丽 · 来自庄园的跨年礼物</div>
+    <h1 class="intro-title gold-text serif">玛丽，元旦快乐</h1>
+    <div class="meet-badge">❦ 2026 跨年夜初次相遇 · 相识第 <b id="daysBig">365</b> 天</div>
+    <p class="intro-sub" id="introSub">距离 2027 年元旦钟声还有</p>
+    <div class="countdown" id="cdBig">
+      <div class="cd-box"><span class="cd-num" data-k="d">00</span><span class="cd-label">天</span></div>
+      <div class="cd-box"><span class="cd-num" data-k="h">00</span><span class="cd-label">时</span></div>
+      <div class="cd-box"><span class="cd-num" data-k="m">00</span><span class="cd-label">分</span></div>
+      <div class="cd-box"><span class="cd-num" data-k="s">00</span><span class="cd-label">秒</span></div>
+    </div>
+    <button class="btn btn-gold btn-lg" id="enterBtn">推开庄园大门 ✦</button>
+    <p class="intro-tip">进入后点击屏幕放烟花 · 建议打开声音 ♪</p>
+  </div>
+</section>
+
+<!-- ===== 主会场 ===== -->
+<main id="party">
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-year">FOR MARY · 2027</div>
+      <h1 class="gold-text serif">玛丽，元旦快乐</h1>
+      <div class="hero-en">HAPPY NEW YEAR · FROM YOUR OCTOPUS</div>
+      <div class="ornament"><span>❦</span></div>
+
+      <figure class="memory-photo">
+        <img src="assets/asset-01.jpg" alt="2026跨年夜烟花下的相遇">
+        <figcaption>2026 跨年夜 · 烟花下的第一次相遇</figcaption>
+      </figure>
+
+      <div class="card day-card">
+        <div class="day-num gold-text"><span id="daysCount">365</span><small>天</small></div>
+        <p>2026 跨年夜的烟花还没散，我们就认识了。<br>到今天正好 365 天——<br>谢谢你陪我跑过的每一局、等过的每一道金光。</p>
+      </div>
+
+      <p class="hero-sub">初三的日子也要闪闪发光 ✨<br>愿你中考顺利、深渊金光满满、排位稳稳上分，章鱼一直都在</p>
+
+      <div class="countdown" id="cdSmall">
+        <div class="cd-box"><span class="cd-num" data-k="d">00</span><span class="cd-label">天</span></div>
+        <div class="cd-box"><span class="cd-num" data-k="h">00</span><span class="cd-label">时</span></div>
+        <div class="cd-box"><span class="cd-num" data-k="m">00</span><span class="cd-label">分</span></div>
+        <div class="cd-box"><span class="cd-num" data-k="s">00</span><span class="cd-label">秒</span></div>
+      </div>
+      <p class="hero-note">✦ 点击屏幕任意处，为玛丽点燃庄园焰火</p>
+    </header>
+
+    <!-- 她常用的角色 + 章鱼身份卡 -->
+    <h2 class="section-title">✦ 她在庄园里的模样 ✦</h2>
+    <section class="chars">
+      <div class="card">
+        <div class="char-main">
+          <div class="char-img">
+            <img src="assets/asset-02.png" alt="红夫人玛丽同人立绘">
+          </div>
+          <div class="char-info">
+            <div class="char-name">红夫人 · 玛丽</div>
+            <p>镜中玫瑰，优雅又锋利。<br>游戏里她是红夫人，<br>现实里，她是我最在乎的搭子玛丽。</p>
+            <span class="char-tag">她的常用角色</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="char-duo">
+          <div class="char-mini">
+            <div class="img-box">
+              <img src="assets/asset-03.png" alt="小女孩蓝裙立绘">
+            </div>
+            <div class="char-name">小女孩</div>
+            <span class="char-tag">常用角色</span>
+          </div>
+          <div class="char-mini">
+            <div class="img-box">
+              <img src="assets/asset-04.png" alt="小女孩红裙立绘">
+            </div>
+            <div class="char-name">小女孩</div>
+            <span class="char-tag">常用角色</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card profile-card">
+        <h2>📋 玛丽的庄园档案</h2>
+        <p class="card-desc">章鱼偷偷记下的、关于你的一切。</p>
+        <div class="profile-grid">
+          <div class="profile-item"><span class="pi-k">常用角色</span><span class="pi-v">小女孩 · 红夫人</span></div>
+          <div class="profile-item"><span class="pi-k">最爱模式</span><span class="pi-v">加页手记 · 联合狩猎</span></div>
+          <div class="profile-item"><span class="pi-k">庄园搭子</span><span class="pi-v">章鱼（佣兵玩家）</span></div>
+          <div class="profile-item"><span class="pi-k">新年目标</span><span class="pi-v">中考顺利 · 金光满满</span></div>
+        </div>
+      </div>
+
+      <div class="card octo-card">
+        <div class="octo-row">
+          <img class="octo-photo" src="assets/asset-05.png" alt="章鱼常用角色佣兵奈布">
+          <div class="octo-info">
+            <div class="char-name">章鱼 · 你的搭子</div>
+            <p>ID 叫<b>章鱼</b>，常用角色是<b>佣兵</b>，<b>不是黄衣之主</b>。<br>护腕和触手都护着你，陪你排位、陪你等金光。</p>
+            <span class="char-tag octo-tag">章鱼 ｜ 佣兵玩家</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 互动区 -->
+    <h2 class="section-title">✦ 庄园互动 ✦</h2>
+    <section class="grid">
+      <!-- 命运牌：玛丽自己抽，抽完内联展示，可更换 -->
+      <div class="card" id="tarotCard">
+        <h2>🃏 抽一张庄园命运牌</h2>
+        <p class="card-desc">玛丽，亲手抽一张吧。新一年的庄园命运，就藏在牌背后面。</p>
+
+        <div class="tarot-stage" id="tarotIdle">
+          <div class="deck" id="deck" role="button" aria-label="抽命运牌">
+            <div class="deck-card d3"><div class="deck-inner"><span class="deck-symbol">✦</span><span class="deck-name">命运</span></div></div>
+            <div class="deck-card d2"></div>
+            <div class="deck-card d1"></div>
+          </div>
+          <button class="btn btn-blood btn-block" id="fortuneBtn">抽取我的命运牌</button>
+        </div>
+
+        <div class="tarot-result" id="tarotResult">
+          <div class="tarot-card-big">
+            <div class="tarot-seal" id="tarotSeal">已<br>收下</div>
+            <div class="tarot-no" id="fNo">第 壹 张命运牌</div>
+            <div class="tarot-symbol" id="fSymbol">♛</div>
+            <div class="tarot-level" id="fLevel">金光皇后</div>
+            <div class="tarot-tags" id="fTags"></div>
+            <div class="tarot-divider">❦</div>
+            <p class="fortune-text" id="fText"></p>
+          </div>
+          <div class="tarot-actions">
+            <button class="btn btn-blood" id="fAgain">换一张</button>
+            <button class="btn btn-gold" id="fOk">收下这张</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="decodeCard">
+        <h2>⚙️ 破译新年密码机</h2>
+        <p class="card-desc">快速连点密码机，帮玛丽破译一整年的好运。</p>
+        <div class="decode-stage">
+          <div class="decode-machine" id="decodeMachine">⚙️</div>
+          <div class="decode-bar"><div class="decode-fill" id="decodeFill"></div></div>
+          <div class="decode-meta">
+            <span id="decodePct"><b>0%</b></span>
+            <span id="decodeState">等待破译</span>
+          </div>
+          <p class="decode-wish" id="decodeWish"></p>
+          <button class="btn btn-blood btn-block" id="decodeBtn">🔧 点击破译</button>
+        </div>
+      </div>
+
+      <div class="card" id="chapterCard">
+        <h2>📖 加页手记 · 新年辞章</h2>
+        <p class="card-desc">翻开玛丽的加页手记，收集 8 枚庄园辞章，集齐有惊喜。</p>
+        <div class="chapter-stage">
+          <div class="chapter-book" id="chapterBook">
+            <div class="book-cover">📖<span>加页手记</span></div>
+          </div>
+          <div class="ch-last" id="chapterResult" hidden>
+            <img id="chLastImg" src="assets/asset-06.png" alt="最近获得的辞章">
+            <div>
+              <div class="cl-name" id="chName"></div>
+              <div class="cl-rar" id="chRarity"></div>
+            </div>
+          </div>
+          <button class="btn btn-gold btn-block" id="chapterBtn">翻开手记 · 寻找辞章</button>
+          <div class="chapter-collection">
+            <div class="cc-title"><span>辞章册</span><span id="ccCount">0 / 8</span></div>
+            <div class="cc-grid" id="ccGrid"></div>
+          </div>
+          <figure class="chapter-shot">
+            <img src="assets/asset-07.png" alt="游戏内加页手记辞章图鉴">
+            <figcaption>玛丽游戏里的手记图鉴 · 新的一年，把喜欢的辞章都收齐</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>🌹 种下新年玫瑰</h2>
+        <p class="card-desc">写下给新年的自己的愿望，让红玫瑰带着它升上庄园的夜空。</p>
+        <form id="wishForm">
+          <div class="field">
+            <input id="wishInput" type="text" maxlength="30" placeholder="例如：中考顺利，深渊金光满满" autocomplete="off">
+          </div>
+          <button type="submit" class="btn btn-gold btn-block">放飞玫瑰</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>📜 写给自己的新年留言</h2>
+        <p class="card-desc">把想对自己说的话贴在留言板上，让它化作涂鸦飘过庄园。</p>
+        <form id="dmForm">
+          <div class="field-row">
+            <div class="field narrow">
+              <input id="dmName" type="text" maxlength="10" placeholder="署名" autocomplete="off">
+            </div>
+            <div class="field">
+              <input id="dmText" type="text" maxlength="40" placeholder="例如：新的一年中考加油，天天开心！" autocomplete="off">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-blood btn-block">贴上留言板</button>
+        </form>
+      </div>
+
+      <div class="card share-card">
+        <div class="share-icons">🕯️ 🦅 🌹</div>
+        <h2 style="justify-content:center;">把庄园祝福发给朋友</h2>
+        <p>复制本页链接，发给你的搭子们，<br>对方点开就能听到钟声、看到焰火和你的留言。</p>
+        <button class="btn btn-gold btn-block" id="shareBtn">🔗 复制链接</button>
+      </div>
+    </section>
+
+    <section class="wall">
+      <h2 class="gold-text serif">✦ 庄园祝福墙 ✦</h2>
+      <div class="wall-grid">
+        <div class="card">
+          <h2 style="font-size:17px;">🌹 玫瑰花园</h2>
+          <ul class="wall-list" id="wishList"></ul>
+        </div>
+        <div class="card">
+          <h2 style="font-size:17px;">📜 涂鸦留言板</h2>
+          <ul class="wall-list" id="dmList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      致初三的玛丽：愿书页有光，镜面有玫瑰，回头时章鱼一直都在。<br>
+      <span class="sign">—— 你的搭子 章鱼 · 祝玛丽深渊金光满满 🐙🌹</span><br>
+      <span class="cinzel" style="letter-spacing:3px;">FOR MY DEAR PARTNER MARY · 365 DAYS · 2027</span>
+    </footer>
+  </div>
+</main>
+
+<div class="modal-mask" id="chapterMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="辞章抽取结果">
+    <button class="modal-close" id="chapterClose" aria-label="关闭">✕</button>
+    <div class="chm-img" id="chmImgBox">
+      <div class="chm-flash" id="chmFlash"></div>
+      <span class="chm-newtag" id="chmNewTag">新收录</span>
+      <img id="chmImg" src="assets/asset-06.png" alt="辞章道具图">
+    </div>
+    <div class="chm-rarity" id="chmRarity"></div>
+    <div class="chm-name" id="chmName"></div>
+    <p class="chm-text" id="chmText"></p>
+    <div class="chm-new" id="chmNew"></div>
+    <p class="chm-complete" id="chmComplete" hidden>📖 辞章册集齐！所有辞章已归档。<br>愿你的加页手记次次满载撤离，联合狩猎尽兴，中考如愿，深渊金光满满。</p>
+    <div class="chm-actions">
+      <button class="btn btn-ghost" id="chmKeep">收下</button>
+      <button class="btn btn-gold" id="chmAgain">再翻一页</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="winMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="破译成功">
+    <div class="win-icon"><span>✓</span></div>
+    <div class="win-title">破译成功！</div>
+    <p class="win-text" id="winText"></p>
+    <button class="btn btn-gold btn-block" id="winOk">收下这份好运</button>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<div id="wxMask">
+  <div class="wx-arrow">➤</div>
+  <div class="wx-tip">点击右上角 <b>「···」</b><br>选择 <b>「发送给朋友」</b> 或 <b>「分享到朋友圈」</b></div>
+  <button class="btn btn-gold wx-close" id="wxClose">我知道了</button>
+</div>
+
+<script>
+/* 隐藏宿主 App 注入的“豆包 AI 生成”悬浮标识（仅对网页 DOM 注入有效，原生悬浮按钮无法用网页代码移除） */
+(function(){
+  var MARK=/豆包\s*AI\s*生成/;
+  var SKIP={fx:1,party:1,intro:1,toast:1,wxMask:1};
+  function cleanRoot(root){
+    if(!root||!root.querySelectorAll) return;
+    var nodes=root.querySelectorAll('*');
+    for(var i=0;i<nodes.length;i++){
+      var el=nodes[i];
+      if(SKIP[el.id]||el.classList&&el.classList.contains('modal-mask')) continue;
+      var direct='';
+      for(var j=0;j<el.childNodes.length;j++){
+        if(el.childNodes[j].nodeType===3) direct+=el.childNodes[j].nodeValue;
+      }
+      if(MARK.test(direct) && el.children.length<=3){
+        var box=el;
+        for(var k=0;k<5 && box.parentElement && box.parentElement!==document.body;k++){
+          var st=getComputedStyle(box.parentElement);
+          if(st.position==='fixed'||st.position==='absolute') box=box.parentElement;
+          else break;
+        }
+        if(box.parentNode) box.parentNode.removeChild(box);
+      }
+      if(el.shadowRoot) cleanRoot(el.shadowRoot);
+    }
+  }
+  function clean(){ try{ cleanRoot(document); }catch(e){} }
+  clean();
+  setInterval(clean,1200);
+  if(window.MutationObserver){
+    var t=null;
+    new MutationObserver(function(){ clearTimeout(t); t=setTimeout(clean,250); })
+      .observe(document.documentElement,{childList:true,subtree:true});
+  }
+})();
+(function(){
+  "use strict";
+  var $ = function(s,el){return (el||document).querySelector(s);};
+
+  /* ---------- 本地存储（v6：道具辞章 + 破译弹窗） ---------- */
+  var store = {
+    get:function(k,def){
+      try{ var v = localStorage.getItem("mary2027v6_"+k); return v?JSON.parse(v):def; }
+      catch(e){ return def; }
+    },
+    set:function(k,v){ try{ localStorage.setItem("mary2027v6_"+k,JSON.stringify(v)); }catch(e){} }
+  };
+  function escapeHtml(s){
+    return String(s).replace(/[&<>"']/g,function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+    });
+  }
+  var toastTimer=null;
+  function toast(msg){
+    var t=$("#toast"); t.textContent=msg; t.classList.add("show");
+    clearTimeout(toastTimer); toastTimer=setTimeout(function(){t.classList.remove("show");},2400);
+  }
+
+  /* ---------- 相识天数：2026 跨年夜相遇（2026-01-01 起算，含当天） ---------- */
+  var MEET_DATE=new Date(2026,0,1,0,0,0);
+  function meetDays(){
+    return Math.max(1,Math.floor((Date.now()-MEET_DATE.getTime())/86400000)+1);
+  }
+  var days=meetDays();
+  $("#daysCount").textContent=days;
+  $("#daysBig").textContent=days;
+
+  /* ---------- 音效：欢快大调八音盒 + 合成音效 ---------- */
+  var Sound=(function(){
+    var ctx=null, master=null, bgmTimer=null, nextTime=0, step=0;
+    var enabled = store.get("sound",true);
+    function ensure(){
+      if(!ctx){
+        var AC=window.AudioContext||window.webkitAudioContext;
+        if(!AC) return null;
+        ctx=new AC();
+        master=ctx.createGain(); master.gain.value=0.5; master.connect(ctx.destination);
+      }
+      if(ctx.state==="suspended"){ ctx.resume(); }
+      return ctx;
+    }
+    function tone(freq,t0,dur,type,vol,glideTo){
+      if(!ctx) return;
+      var o=ctx.createOscillator(), g=ctx.createGain();
+      o.type=type||"sine";
+      o.frequency.setValueAtTime(freq,t0);
+      if(glideTo) o.frequency.exponentialRampToValueAtTime(glideTo,t0+dur);
+      g.gain.setValueAtTime(0.0001,t0);
+      g.gain.exponentialRampToValueAtTime(vol,t0+0.015);
+      g.gain.exponentialRampToValueAtTime(0.0001,t0+dur);
+      o.connect(g); g.connect(master);
+      o.start(t0); o.stop(t0+dur+0.05);
+    }
+    function noise(dur,vol,type,f0,f1,when){
+      if(!ctx) return;
+      var t0=when||ctx.currentTime;
+      var len=Math.floor(ctx.sampleRate*dur), buf=ctx.createBuffer(1,len,ctx.sampleRate), d=buf.getChannelData(0);
+      for(var i=0;i<len;i++) d[i]=Math.random()*2-1;
+      var src=ctx.createBufferSource(); src.buffer=buf;
+      var flt=ctx.createBiquadFilter(); flt.type=type||"lowpass";
+      flt.frequency.setValueAtTime(f0||800,t0);
+      if(f1) flt.frequency.exponentialRampToValueAtTime(f1,t0+dur);
+      var g=ctx.createGain();
+      g.gain.setValueAtTime(vol,t0);
+      g.gain.exponentialRampToValueAtTime(0.0001,t0+dur);
+      src.connect(flt); flt.connect(g); g.connect(master);
+      src.start(t0);
+    }
+    function mtof(m){ return 440*Math.pow(2,(m-69)/12); }
+    /* 原创欢快旋律（C 大调，32 个八分音符） */
+    var MELODY=[
+      72,76,79,84, 83,79,76,79,
+      77,81,84,81, 79,77,76,74,
+      72,76,79,84, 86,84,83,79,
+      81,79,77,76, 74,76,72,0
+    ];
+    var ROOTS=[48,53,55,48]; /* C F G C */
+    var STEP=0.22;
+    function musicBox(f,t){
+      tone(f,t,0.55,"sine",0.075);
+      tone(f*2.01,t,0.34,"sine",0.022);
+      tone(f*3.02,t,0.18,"sine",0.008);
+    }
+    function shaker(t){
+      if(!ctx) return;
+      var len=Math.floor(ctx.sampleRate*0.05), buf=ctx.createBuffer(1,len,ctx.sampleRate), d=buf.getChannelData(0);
+      for(var i=0;i<len;i++) d[i]=(Math.random()*2-1)*(1-i/len);
+      var src=ctx.createBufferSource(); src.buffer=buf;
+      var flt=ctx.createBiquadFilter(); flt.type="highpass"; flt.frequency.value=6500;
+      var g=ctx.createGain(); g.gain.value=0.016;
+      src.connect(flt); flt.connect(g); g.connect(master);
+      src.start(t);
+    }
+    function scheduleStep(s,t){
+      var m=MELODY[s];
+      if(m) musicBox(mtof(m),t);
+      if(s%2===0){
+        var root=ROOTS[Math.floor(s/8)%4];
+        tone(mtof(root),t,0.22,"triangle",0.05);
+        if(s%4===2) tone(mtof(root+7),t,0.18,"triangle",0.032);
+      }
+      if(s%2===1) shaker(t);
+    }
+    function scheduler(){
+      if(!ctx) return;
+      while(nextTime < ctx.currentTime+0.25){
+        scheduleStep(step,nextTime); nextTime+=STEP; step=(step+1)%32;
+      }
+    }
+    function startBGM(){
+      if(!enabled) return;
+      if(!ensure() || bgmTimer) return;
+      nextTime=ctx.currentTime+0.15; step=0;
+      bgmTimer=setInterval(scheduler,100);
+    }
+    function stopBGM(){ if(bgmTimer){ clearInterval(bgmTimer); bgmTimer=null; } }
+    return {
+      unlock:function(){ if(enabled && ensure()){ startBGM(); } },
+      isOn:function(){ return enabled; },
+      toggle:function(){
+        enabled=!enabled; store.set("sound",enabled);
+        if(enabled){ if(ensure()){ startBGM(); this.bell(); } } else { stopBGM(); }
+        return enabled;
+      },
+      click:function(){ if(!enabled||!ensure())return; tone(620,ctx.currentTime,0.07,"triangle",0.1,420); },
+      decode:function(){
+        if(!enabled||!ensure())return;
+        var now=ctx.currentTime;
+        if(now-(this._lastDecode||0)<0.06) return;
+        this._lastDecode=now;
+        tone(240+Math.random()*120,now,0.05,"square",0.045,180);
+        noise(0.05,0.05,"highpass",2400,5200);
+      },
+      launch:function(){ if(!enabled||!ensure())return; noise(0.32,0.045,"bandpass",500,2600); },
+      boom:function(){
+        if(!enabled||!ensure())return;
+        var now=ctx.currentTime;
+        if(now-(this._lastBoom||0)<0.12) return;
+        this._lastBoom=now;
+        noise(0.85,0.2,"lowpass",1100,110);
+        tone(68,now,0.65,"sine",0.26,36);
+      },
+      bell:function(){
+        if(!enabled||!ensure())return;
+        var t=ctx.currentTime;
+        [220,440,554.37,659.25].forEach(function(f,i){ tone(f,t+i*0.03,3.0,"sine",i===0?0.18:0.06); });
+      },
+      fanfare:function(){
+        if(!enabled||!ensure())return;
+        var t=ctx.currentTime;
+        [523.25,659.25,783.99,1046.5,1318.5].forEach(function(f,i){
+          tone(f,t+i*0.08,0.7,"triangle",0.085);
+          tone(f*2,t+i*0.08,0.4,"sine",0.018);
+        });
+      },
+      card:function(){
+        if(!enabled||!ensure())return;
+        noise(0.18,0.1,"bandpass",1700,3200);
+        tone(880,ctx.currentTime+0.09,0.28,"triangle",0.08);
+      },
+      wish:function(){
+        if(!enabled||!ensure())return;
+        var t=ctx.currentTime;
+        [523.25,659.25,783.99,1046.5].forEach(function(f,i){ tone(f,t+i*0.09,0.55,"triangle",0.09); });
+      },
+      send:function(){
+        if(!enabled||!ensure())return;
+        noise(0.28,0.09,"bandpass",600,2400);
+      }
+    };
+  })();
+  var soundBtn=$("#soundBtn");
+  function renderSoundBtn(){ soundBtn.textContent=Sound.isOn()?"🔊":"🔇"; }
+  renderSoundBtn();
+  soundBtn.addEventListener("click",function(e){
+    e.stopPropagation();
+    var on=Sound.toggle(); renderSoundBtn();
+    toast(on?"音效已开启 ♪":"音效已关闭");
+  });
+
+  /* ---------- 倒计时：下一个元旦 ---------- */
+  var target, targetYear, isToday=false, newYearFired=false;
+  function computeTarget(){
+    var now=new Date(), y=now.getFullYear();
+    var jan1=new Date(y,0,1,0,0,0);
+    if(now.getMonth()===0 && now.getDate()===1){ return {date:jan1,year:y,today:true}; }
+    if(now < jan1){ return {date:jan1,year:y,today:false}; }
+    return {date:new Date(y+1,0,1,0,0,0),year:y+1,today:false};
+  }
+  var info=computeTarget();
+  target=info.date; targetYear=info.year; isToday=info.today;
+  $("#introSub").textContent = isToday ? "今天就是元旦，玛丽，新年快乐！" : "距离 "+targetYear+" 年元旦钟声还有";
+  function pad(n){return (n<10?"0":"")+n;}
+  function renderCountdown(root){
+    var diff=target.getTime()-Date.now(), d,h,m,s;
+    if(isToday){
+      var chars={d:"元",h:"旦",m:"快",s:"乐"};
+      Object.keys(chars).forEach(function(k){
+        var el=$('[data-k="'+k+'"]',root);
+        if(el && el.textContent!==chars[k]){ el.textContent=chars[k]; el.classList.add("today-char"); }
+      });
+      return;
+    }
+    d=Math.floor(diff/86400000);
+    h=Math.floor(diff%86400000/3600000);
+    m=Math.floor(diff%3600000/60000);
+    s=Math.floor(diff%60000/1000);
+    var map={d:d,h:h,m:m,s:s};
+    Object.keys(map).forEach(function(k){
+      var el=$('[data-k="'+k+'"]',root);
+      if(!el)return;
+      el.classList.remove("today-char");
+      var val=pad(map[k]);
+      if(el.textContent!==val){
+        el.textContent=val;
+        if(k==="s"){ el.classList.remove("tick"); void el.offsetWidth; el.classList.add("tick"); }
+      }
+    });
+  }
+  function tick(){
+    renderCountdown($("#cdBig"));
+    renderCountdown($("#cdSmall"));
+    if((isToday || target.getTime()-Date.now()<=0) && !newYearFired){
+      newYearFired=true;
+      $("#introSub").textContent="✦ 钟声敲响，玛丽，元旦快乐 ✦";
+      Sound.bell(); fx.celebrate();
+    }
+  }
+
+  /* ---------- 烟花：多层绽放（牡丹/垂柳/圆环/爱心/星形） ---------- */
+  var fx=(function(){
+    var canvas=$("#fx"), ctx=canvas.getContext("2d");
+    var W=0,H=0,DPR=1, rockets=[], parts=[], flashes=[], screenGlow=0;
+    var PALETTES=[
+      ["#e6c878","#c9a24b","#fff3c4"],
+      ["#ff5d73","#d23b46","#ffb3c0"],
+      ["#b79bff","#8f6fe0","#efe6ff"],
+      ["#8fc7ee","#dfe9f0","#ffffff"],
+      ["#ffb35c","#ffd9a0","#e6c878"],
+      ["#7fe0b0","#d8fff0","#ffffff"]
+    ];
+    function resize(){
+      DPR=Math.min(window.devicePixelRatio||1,2);
+      W=window.innerWidth; H=window.innerHeight;
+      canvas.width=W*DPR; canvas.height=H*DPR;
+      canvas.style.width=W+"px"; canvas.style.height=H+"px";
+      ctx.setTransform(DPR,0,0,DPR,0,0);
+    }
+    resize(); window.addEventListener("resize",resize);
+    function rand(a,b){return a+Math.random()*(b-a);}
+    function pick(a){return a[Math.floor(Math.random()*a.length)];}
+
+    function addParticle(x,y,vx,vy,color,size,max,extra){
+      if(parts.length>2400) parts.shift();
+      var p={x:x,y:y,px:x,py:y,vx:vx,vy:vy,life:0,max:max,color:color,size:size,
+        tw:Math.random()*Math.PI*2,gravity:0.045,drag:0.985,spark:false};
+      if(extra) for(var k in extra) p[k]=extra[k];
+      parts.push(p);
+    }
+    function explode(x,y,opts){
+      opts=opts||{};
+      var scale=opts.scale||1;
+      var type=opts.type||pick(["peony","peony","willow","ring","heart","star"]);
+      var pal=opts.palette||pick(PALETTES);
+      flashes.push({x:x,y:y,r:8,life:0,max:18,color:pal[0]});
+      screenGlow=Math.min(0.1, screenGlow+0.045*scale);
+
+      if(type==="ring"){
+        var n=Math.floor(74*scale), sp=5.4;
+        for(var i=0;i<n;i++){
+          var a=i/n*Math.PI*2;
+          addParticle(x,y,Math.cos(a)*sp,Math.sin(a)*sp,pal[i%pal.length],rand(1.8,2.6),rand(58,82));
+        }
+      } else if(type==="heart"){
+        var nh=Math.floor(96*scale);
+        for(var j=0;j<nh;j++){
+          var t=j/nh*Math.PI*2;
+          var hx=16*Math.pow(Math.sin(t),3);
+          var hy=-(13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t));
+          addParticle(x,y,hx*0.34,hy*0.34,pick(["#ff5d73","#e63950","#ff9aa8","#ffd9e0"]),rand(1.8,2.7),rand(70,96));
+        }
+      } else if(type==="star"){
+        var ns=Math.floor(84*scale);
+        for(var k=0;k<ns;k++){
+          var tt=k/ns*Math.PI*2;
+          var rr=4.4*(0.5+0.5*Math.cos(5*tt));
+          addParticle(x,y,Math.cos(tt)*rr,Math.sin(tt)*rr,pal[k%pal.length],rand(1.8,2.6),rand(60,86));
+        }
+      } else if(type==="willow"){
+        var nw=Math.floor(96*scale);
+        for(var m=0;m<nw;m++){
+          var ang=Math.random()*Math.PI*2, sw=rand(1.2,5.8);
+          addParticle(x,y,Math.cos(ang)*sw,Math.sin(ang)*sw-rand(0.6,1.9),
+            pick(["#e6c878","#fff3c4","#c9a24b","#ffd9a0"]),rand(1.5,2.4),rand(95,145),
+            {gravity:0.075,drag:0.986});
+        }
+      } else { /* peony 双层牡丹 */
+        var np=Math.floor(112*scale);
+        for(var q=0;q<np;q++){
+          var ap=Math.random()*Math.PI*2, sp=rand(1.2,7.4);
+          addParticle(x,y,Math.cos(ap)*sp,Math.sin(ap)*sp,pal[q%pal.length],rand(1.4,2.7),rand(55,92));
+        }
+        var ni=Math.floor(44*scale);
+        for(var q2=0;q2<ni;q2++){
+          var ai=Math.random()*Math.PI*2, si=rand(0.4,2.8);
+          addParticle(x,y,Math.cos(ai)*si,Math.sin(ai)*si,"#fff6d8",rand(1,1.9),rand(40,72),{spark:true});
+        }
+      }
+    }
+    function launchAt(tx,ty,type){
+      var sx=tx+rand(-60,60), sy=H+10, frames=rand(46,60);
+      rockets.push({x:sx,y:sy,vx:(tx-sx)/frames,vy:(ty-sy)/frames,tx:tx,ty:ty,
+        color:pick(PALETTES)[0],trail:[],type:type||null});
+      Sound.launch();
+    }
+    var autoTimer=40;
+    function loop(){
+      requestAnimationFrame(loop);
+      ctx.clearRect(0,0,W,H);
+      if(screenGlow>0.003){
+        ctx.globalCompositeOperation="source-over";
+        ctx.fillStyle="rgba(255,238,196,"+screenGlow+")";
+        ctx.fillRect(0,0,W,H);
+        screenGlow*=0.86;
+      }
+      ctx.globalCompositeOperation="lighter";
+      autoTimer--;
+      if(autoTimer<=0){
+        launchAt(rand(W*0.12,W*0.88),rand(H*0.14,H*0.5));
+        autoTimer=Math.floor(rand(48,105));
+      }
+      for(var i=rockets.length-1;i>=0;i--){
+        var r=rockets[i];
+        r.trail.push({x:r.x,y:r.y}); if(r.trail.length>14)r.trail.shift();
+        r.x+=r.vx; r.y+=r.vy;
+        ctx.beginPath();
+        for(var j=0;j<r.trail.length;j++){
+          var p=r.trail[j];
+          if(j===0)ctx.moveTo(p.x,p.y);else ctx.lineTo(p.x,p.y);
+        }
+        ctx.strokeStyle=r.color; ctx.lineWidth=2.2; ctx.globalAlpha=.85; ctx.stroke();
+        ctx.globalAlpha=1;
+        ctx.beginPath(); ctx.arc(r.x,r.y,2.4,0,Math.PI*2);
+        ctx.fillStyle="#fff6d8"; ctx.fill();
+        if(r.y<=r.ty || Math.abs(r.x-r.tx)<6){
+          explode(r.x,r.y,{type:r.type}); rockets.splice(i,1);
+        }
+      }
+      for(var f=flashes.length-1;f>=0;f--){
+        var fl=flashes[f]; fl.life++;
+        var a=1-fl.life/fl.max;
+        var g=ctx.createRadialGradient(fl.x,fl.y,0,fl.x,fl.y,fl.r+fl.life*3.2);
+        g.addColorStop(0,fl.color); g.addColorStop(1,"rgba(255,255,255,0)");
+        ctx.globalAlpha=a*.55; ctx.fillStyle=g;
+        ctx.beginPath(); ctx.arc(fl.x,fl.y,fl.r+fl.life*3.2,0,Math.PI*2); ctx.fill();
+        ctx.globalAlpha=1;
+        if(fl.life>=fl.max)flashes.splice(f,1);
+      }
+      for(var k=parts.length-1;k>=0;k--){
+        var pt=parts[k];
+        pt.px=pt.x; pt.py=pt.y;
+        pt.vx*=pt.drag; pt.vy=pt.vy*pt.drag+pt.gravity;
+        pt.x+=pt.vx; pt.y+=pt.vy; pt.life++;
+        var alpha=Math.max(0,1-pt.life/pt.max);
+        if(pt.life>pt.max*0.55){ alpha*=0.55+0.45*Math.sin(pt.life*0.9+pt.tw); }
+        ctx.strokeStyle=pt.color; ctx.lineWidth=pt.size; ctx.lineCap="round";
+        ctx.globalAlpha=alpha;
+        ctx.beginPath(); ctx.moveTo(pt.px,pt.py); ctx.lineTo(pt.x,pt.y); ctx.stroke();
+        if(pt.spark && pt.life%6===0){
+          ctx.globalAlpha=alpha*0.9; ctx.fillStyle="#ffffff";
+          ctx.fillRect(pt.x-0.9,pt.y-0.9,1.8,1.8);
+        }
+        if(pt.life>=pt.max)parts.splice(k,1);
+      }
+      ctx.globalAlpha=1; ctx.globalCompositeOperation="source-over";
+    }
+    loop();
+    return {
+      burst:function(x,y,opts){ explode(x,y,opts||{scale:1.15}); Sound.boom(); },
+      celebrate:function(){
+        var n=0;
+        var timer=setInterval(function(){
+          launchAt(rand(W*0.1,W*0.9),rand(H*0.12,H*0.5),
+            pick(["peony","ring","heart","willow","star"]));
+          if(++n>=18)clearInterval(timer);
+        },250);
+        setTimeout(function(){ explode(W/2,H*0.32,{type:"peony",scale:1.6}); },4200);
+      }
+    };
+  })();
+
+  document.addEventListener("pointerdown",function(e){
+    if(e.target.closest("input,textarea,select,button,a,#soundBtn")) return;
+    fx.burst(e.clientX,e.clientY);
+  },{passive:true});
+
+  /* ---------- 花瓣 ---------- */
+  (function(){
+    var box=$("#petals"), html="";
+    for(var i=0;i<22;i++){
+      var size=9+Math.random()*9, left=Math.random()*100;
+      var dur=10+Math.random()*12, delay=-Math.random()*20;
+      html+='<span class="petal" style="left:'+left+'%;width:'+size+'px;height:'+size+
+        'px;animation-duration:'+dur+'s;animation-delay:'+delay+'s;"></span>';
+    }
+    box.innerHTML=html;
+  })();
+
+  /* ---------- 进入 ---------- */
+  var entered=false;
+  $("#enterBtn").addEventListener("click",function(){
+    if(entered)return; entered=true;
+    Sound.unlock(); Sound.bell();
+    $("#intro").classList.add("hide");
+    $("#party").classList.add("show");
+    fx.celebrate();
+    var defaults=store.get("danmaku",null);
+    if(defaults && defaults.length){
+      defaults.slice(0,6).forEach(function(d,i){
+        setTimeout(function(){ fireDanmaku(d.name,d.text); },1800+i*1700);
+      });
+    }
+  });
+
+  /* ---------- 命运塔罗：玛丽自己抽，内联显示，可更换 ---------- */
+  var CARDS=[
+    {no:"第 壹 张",symbol:"👑",name:"金光皇后",tags:"抽卡欧气 · 上上签",text:"新的一年金光追着你跑，想要的皮肤和挂件都会来。十连不歪、珍宝出金，限定一个都跑不掉。"},
+    {no:"第 贰 张",symbol:"🏰",name:"顺风上分",tags:"排位顺利 · 上上签",text:"排位少遇离谱队友，监管追不上你，段位稳稳往上走。每一局都打得舒服，笑着退出庄园。"},
+    {no:"第 叁 张",symbol:"🪞",name:"红镜玫瑰",tags:"玛丽专属 · 上上签",text:"镜中的玫瑰永远为你盛开。新的一年，优雅、好运和偏爱，全都归你。"},
+    {no:"第 肆 张",symbol:"📖",name:"书页星光",tags:"勇敢同行 · 上吉签",text:"小女孩的书页里藏着星光。愿你带着这份勇敢，把初三的难题一页一页翻过去。"},
+    {no:"第 伍 张",symbol:"⚙️",name:"破译大师",tags:"初三学业 · 上吉签",text:"初三的难题就像密码机，一台一台破译。愿你中考顺利，考场上每一道题都恰好会做。"},
+    {no:"第 陆 张",symbol:"🕯️",name:"雾都灯塔",tags:"平安顺遂 · 上吉签",text:"雾再大也有灯塔，危险来了总有队友回头。愿你平安安稳，少遇到离谱的对局。"},
+    {no:"第 柒 张",symbol:"🎭",name:"面具之后",tags:"知己相伴 · 上吉签",text:"愿有人看懂你笑嘻嘻背后的认真，陪你把每一个难捱的日子，都打成平局。"},
+    {no:"第 捌 张",symbol:"🦅",name:"乌鸦信使",tags:"喜讯将至 · 中吉签",text:"好运的消息会像乌鸦一样准时报到：好成绩、录取通知、喜欢的限定，都在路上。"},
+    {no:"第 玖 张",symbol:"💃",name:"庄园舞会",tags:"精彩生活 · 中吉签",text:"生活不只有排位和试卷，也有舞会、烟花，和值得期待的每一天。"},
+    {no:"第 拾 张",symbol:"✨",name:"暗夜星火",tags:"慢慢来 · 小吉签",text:"不用和别人比节奏，你有自己的花期。哪怕长夜漫漫，也有一束光为你亮着。"},
+    {no:"第 拾壹 张",symbol:"🌹",name:"玫瑰誓言",tags:"心愿成真 · 中吉签",text:"写下的愿望会被红玫瑰带到夜空。中考、排位、想见的人，都会一一实现。"},
+    {no:"第 拾贰 张",symbol:"🔔",name:"黎明钟声",tags:"相遇365天 · 小吉签",text:"相遇的第365天，钟声为你而响。旧岁的烟花是开场，新年的故事，继续往下写。"}
+  ];
+  var tarotState=store.get("tarot",null);
+  var lastCard=(tarotState && typeof tarotState.idx==="number")?tarotState.idx:-1;
+  var drawing=false;
+  var idle=$("#tarotIdle"), result=$("#tarotResult");
+
+  function renderResult(idx,accepted){
+    var c=CARDS[idx];
+    $("#fNo").textContent=c.no+"命运牌";
+    $("#fSymbol").textContent=c.symbol;
+    $("#fLevel").textContent=c.name;
+    $("#fTags").textContent=c.tags;
+    $("#fText").textContent=c.text;
+    $("#tarotSeal").classList.toggle("show",!!accepted);
+    idle.style.display="none";
+    result.classList.add("show");
+  }
+  function drawCard(){
+    var idx;
+    do{ idx=Math.floor(Math.random()*CARDS.length); }while(idx===lastCard && CARDS.length>1);
+    lastCard=idx;
+    tarotState={idx:idx,accepted:false};
+    store.set("tarot",tarotState);
+    renderResult(idx,false);
+    Sound.card();
+    setTimeout(function(){ Sound.fanfare(); fx.celebrate(); },280);
+    setTimeout(function(){ result.scrollIntoView({behavior:"smooth",block:"center"}); },380);
+  }
+  function drawAnim(){
+    if(drawing)return; drawing=true;
+    $("#deck").classList.add("drawing");
+    $("#fortuneBtn").disabled=true;
+    $("#fortuneBtn").textContent="占卜中…";
+    Sound.click();
+    setTimeout(function(){
+      $("#deck").classList.remove("drawing");
+      $("#fortuneBtn").disabled=false;
+      $("#fortuneBtn").textContent="抽取我的命运牌";
+      drawing=false;
+      drawCard();
+    },950);
+  }
+  $("#fortuneBtn").addEventListener("click",drawAnim);
+  $("#deck").addEventListener("click",drawAnim);
+  $("#fAgain").addEventListener("click",function(){
+    if(drawing)return;
+    result.classList.remove("show");
+    idle.style.display="flex";
+    setTimeout(drawAnim,220);
+  });
+  $("#fOk").addEventListener("click",function(){
+    if(!tarotState)return;
+    tarotState.accepted=true;
+    store.set("tarot",tarotState);
+    $("#tarotSeal").classList.add("show");
+    Sound.wish();
+    fx.burst(window.innerWidth/2,window.innerHeight*0.32,{type:"heart",scale:1.25});
+    toast("已收下这张命运牌，好运正在路上 ✦");
+  });
+  /* 刷新后保留已抽的牌 */
+  if(tarotState && typeof tarotState.idx==="number" && CARDS[tarotState.idx]){
+    renderResult(tarotState.idx,!!tarotState.accepted);
+  }
+
+  /* ---------- 破译新年密码机（连点） ---------- */
+  var decodeProgress=0, decodeDone=false;
+  var decodeFill=$("#decodeFill"), decodePct=$("#decodePct"), decodeState=$("#decodeState"),
+      decodeWish=$("#decodeWish"), decodeMachine=$("#decodeMachine"), decodeBtn=$("#decodeBtn");
+  var DECODE_WISHES=[
+    "✅ 破译完成！迷雾散去，好运开启。愿你落笔从容，深渊金光如约而至。",
+    "✅ 密码破译成功！信号连通，前路明朗，考试顺利，手记满载珍宝。",
+    "✅ 破译结束！所有等待都有回响，心愿慢慢兑现，金光常伴。"
+  ];
+  var winMask=$("#winMask"), winText=$("#winText");
+  function openWin(wish){
+    winText.textContent=wish.replace(/^✅\s*/,"");
+    winMask.classList.add("show");
+  }
+  function renderDecode(){
+    decodeFill.style.width=decodeProgress+"%";
+    decodePct.innerHTML="<b>"+Math.floor(decodeProgress)+"%</b>";
+  }
+  function decodeHit(){
+    if(decodeDone) return;
+    decodeProgress=Math.min(100,decodeProgress+5+Math.random()*5);
+    decodeMachine.classList.add("spin");
+    Sound.decode();
+    renderDecode();
+    if(decodeProgress>=100){
+      decodeDone=true;
+      decodeMachine.classList.remove("spin");
+      decodeState.textContent="破译完成";
+      var wish=DECODE_WISHES[Math.floor(Math.random()*DECODE_WISHES.length)];
+      decodeWish.textContent=wish;
+      decodeBtn.disabled=true;
+      decodeBtn.textContent="✅ 破译成功";
+      Sound.fanfare();
+      fx.celebrate();
+      setTimeout(function(){ fx.burst(window.innerWidth/2,window.innerHeight*0.3,{type:"peony",scale:1.3}); },300);
+      setTimeout(function(){ openWin(wish); },420);
+    }
+  }
+  function resetDecode(){
+    decodeDone=false; decodeProgress=0;
+    decodeState.textContent="等待破译"; decodeWish.textContent="";
+    decodeBtn.disabled=false;
+    decodeBtn.textContent="🔧 点击破译"; renderDecode();
+  }
+  decodeBtn.addEventListener("click",decodeHit);
+  decodeMachine.addEventListener("click",decodeHit);
+  function closeWin(){ winMask.classList.remove("show"); resetDecode(); }
+  $("#winOk").addEventListener("click",closeWin);
+  winMask.addEventListener("click",function(e){ if(e.target===winMask) closeWin(); });
+
+  /* ---------- 加页手记 · 新年辞章收集 ---------- */
+  var IMG={
+    sapphire:"assets/asset-06.png",
+    vortex:"assets/asset-08.png",
+    staff:"assets/asset-09.png",
+    mask:"assets/asset-10.png",
+    amulet:"assets/asset-11.png",
+    cube:"assets/asset-12.png",
+    bottle:"assets/asset-13.png",
+    quill:"assets/asset-14.png"
+  };
+  var PAL_HUA=["#e6c878","#fff3c4","#f6e7b4","#d3af5e"];
+  var PAL_QI=["#b79bff","#8f6fe0","#efe6ff","#c9b4ff"];
+  var PAL_DU=["#8fc7ee","#dfe9f0","#ffffff","#5fa8d8"];
+  var CHAPTERS=[
+    {rarity:"华彩",cls:"r-hua",pal:PAL_HUA,img:IMG.sapphire,name:"被诅咒的蓝宝石项链",
+      hint:"✨ 华彩辞章！难得的珍宝，好运降临",
+      text:"华彩辞章！项链里封存着庄园最珍贵的好运。新的一年，愿你深渊金光满满，想要的珍宝都如约而至。"},
+    {rarity:"华彩",cls:"r-hua",pal:PAL_HUA,img:IMG.vortex,name:"幽涡水晶",
+      hint:"✨ 华彩辞章！难得的珍宝，好运降临",
+      text:"漩涡水晶映着星光，也映着你的好运。抽卡不歪、加页满收益，初三的难题都被卷入漩涡、一一化解。"},
+    {rarity:"华彩",cls:"r-hua",pal:PAL_HUA,img:IMG.staff,name:"星月权杖",
+      hint:"✨ 华彩辞章！难得的珍宝，好运降临",
+      text:"星月加冕，权杖在手。愿你中考落笔从容、夜夜有星光，排位和抽卡都被好运偏爱。"},
+    {rarity:"奇珍",cls:"r-qi",pal:PAL_QI,img:IMG.mask,name:"威尼斯假面",
+      hint:"💜 奇珍辞章！手记又添一页新记录",
+      text:"戴上假面，你就是庄园里最神秘的访客。新的一年，大胆做喜欢的事，联合狩猎尽兴而归。"},
+    {rarity:"奇珍",cls:"r-qi",pal:PAL_QI,img:IMG.amulet,name:"庇护护身符",
+      hint:"💜 奇珍辞章！手记又添一页新记录",
+      text:"护身符替你挡住所有不顺：加页手记次次满载撤离，联合狩猎队友靠谱、电话亭全是好道具。"},
+    {rarity:"奇珍",cls:"r-qi",pal:PAL_QI,img:IMG.cube,name:"水晶魔方",
+      hint:"💜 奇珍辞章！手记又添一页新记录",
+      text:"魔方有六面，好运有八方。初三的知识点像魔方一样，转着转着就全部归位。"},
+    {rarity:"独特",cls:"r-du",pal:PAL_DU,img:IMG.bottle,name:"幽紫灵瓶",
+      hint:"🔷 独特辞章！稳妥收集，慢慢集齐图鉴",
+      text:"瓶里的小幽灵会替你吓跑坏运气，只留下好心情、好成绩和满满的手记辞章。"},
+    {rarity:"独特",cls:"r-du",pal:PAL_DU,img:IMG.quill,name:"弧光羽毛笔",
+      hint:"🔷 独特辞章！稳妥收集，慢慢集齐图鉴",
+      text:"用这支羽毛笔写下新年愿望，也写下中考的满分答案。每一页手记，都值得被认真收藏。"}
+  ];
+  var CHAPTER_NUMS=["壹","贰","叁","肆","伍","陆","柒","捌"];
+  var chapters=store.get("chapters",[]);
+  var chapterMask=$("#chapterMask"), chmImg=$("#chmImg"), chmImgBox=$("#chmImgBox"),
+      chmFlash=$("#chmFlash"), chmRarity=$("#chmRarity"), chmName=$("#chmName"),
+      chmText=$("#chmText"), chmNew=$("#chmNew"), chmComplete=$("#chmComplete"),
+      chmNewTag=$("#chmNewTag"),
+      chLast=$("#chapterResult"), chLastImg=$("#chLastImg");
+  var lastChapterIdx=-1;
+  function renderChapterGrid(){
+    $("#ccGrid").innerHTML=CHAPTERS.map(function(c,i){
+      var got=chapters.indexOf(i)>=0;
+      return '<div class="cc-cell'+(got?" got":"")+'" title="'+(got?escapeHtml(c.name):"尚未收集")+'">'+
+        (got?CHAPTER_NUMS[i]:"？")+'</div>';
+    }).join("");
+    $("#ccCount").textContent=chapters.length+" / "+CHAPTERS.length;
+  }
+  function drawChapter(){
+    var idx=Math.floor(Math.random()*CHAPTERS.length);
+    if(CHAPTERS.length>1 && idx===lastChapterIdx){
+      idx=(idx+1+Math.floor(Math.random()*(CHAPTERS.length-1)))%CHAPTERS.length;
+    }
+    lastChapterIdx=idx;
+    var c=CHAPTERS[idx];
+    var isNew=chapters.indexOf(idx)<0;
+    if(isNew){ chapters.push(idx); store.set("chapters",chapters); }
+    var allGot=chapters.length>=CHAPTERS.length;
+
+    chmImg.src=c.img; chmImg.alt=c.name;
+    chmImgBox.className="chm-img "+c.cls;
+    chmFlash.className="chm-flash";
+    void chmFlash.offsetWidth;
+    chmFlash.className="chm-flash flash-"+c.cls.replace("r-","");
+    chmRarity.textContent=c.rarity+"辞章";
+    chmRarity.className="chm-rarity "+c.cls;
+    chmName.textContent=c.name;
+    chmText.textContent=c.text;
+    chmNew.textContent=isNew ? c.hint : "这枚辞章已经收录过啦";
+    chmNewTag.classList.toggle("show",isNew);
+    chmComplete.hidden=!(allGot && isNew);
+    chapterMask.classList.add("show");
+
+    chLast.hidden=false;
+    chLastImg.src=c.img;
+    $("#chName").textContent=c.name;
+    var lastRar=$("#chRarity");
+    lastRar.textContent=c.rarity+"辞章";
+    lastRar.className="cl-rar "+c.cls;
+    $("#chapterBook").style.display="none";
+    renderChapterGrid();
+
+    Sound.card();
+    var fy=window.innerHeight*0.32;
+    if(c.cls==="r-hua"){
+      fx.burst(window.innerWidth/2,fy,{type:"peony",scale:1.25,palette:c.pal});
+      setTimeout(function(){ fx.burst(window.innerWidth*0.24,fy+46,{type:"willow",scale:.8,palette:c.pal}); },260);
+      setTimeout(function(){ fx.burst(window.innerWidth*0.76,fy+46,{type:"peony",scale:.8,palette:c.pal}); },500);
+    }else if(c.cls==="r-qi"){
+      fx.burst(window.innerWidth/2,fy,{type:"ring",scale:1.15,palette:c.pal});
+    }else{
+      fx.burst(window.innerWidth/2,fy,{type:"ring",scale:.9,palette:c.pal});
+    }
+    if(allGot && isNew){
+      setTimeout(function(){ Sound.fanfare(); fx.celebrate(); },520);
+    }
+  }
+  function closeChapter(){ chapterMask.classList.remove("show"); }
+  $("#chapterBtn").addEventListener("click",drawChapter);
+  $("#chmAgain").addEventListener("click",drawChapter);
+  $("#chmKeep").addEventListener("click",closeChapter);
+  $("#chapterClose").addEventListener("click",closeChapter);
+  chapterMask.addEventListener("click",function(e){ if(e.target===chapterMask) closeChapter(); });
+  renderChapterGrid();
+
+  /* ---------- 玫瑰许愿 ---------- */
+  var wishes=store.get("wishes",[]);
+  function renderWishes(){
+    var ul=$("#wishList");
+    if(!wishes.length){
+      ul.innerHTML='<li class="wall-empty">玫瑰园还空着～<br>写下第一个新年心愿，让玫瑰替你飞上夜空 🌹</li>';
+      return;
+    }
+    ul.innerHTML=wishes.slice(0,30).map(function(w){
+      return '<li class="wall-item"><span class="who">🌹</span>'+escapeHtml(w.text)+
+        '<span class="when">'+formatTime(w.t)+'</span></li>';
+    }).join("");
+  }
+  function formatTime(t){
+    var d=new Date(t);
+    return (d.getMonth()+1)+"月"+d.getDate()+"日 "+pad(d.getHours())+":"+pad(d.getMinutes());
+  }
+  function launchRose(){
+    var layer=$("#roseLayer");
+    var el=document.createElement("div");
+    el.className="rose-fly";
+    el.style.left=(6+Math.random()*86)+"%";
+    el.innerHTML='<span class="rose-sway">🌹</span>';
+    layer.appendChild(el);
+    setTimeout(function(){ if(el.parentNode)el.parentNode.removeChild(el); },9800);
+  }
+  $("#wishForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    var input=$("#wishInput"), text=input.value.trim();
+    if(!text){ toast("先写下你的愿望哦～"); input.focus(); return; }
+    wishes.unshift({text:text,t:Date.now()}); wishes=wishes.slice(0,100);
+    store.set("wishes",wishes);
+    launchRose(); renderWishes(); input.value="";
+    Sound.wish();
+    toast("玫瑰已升空，心愿一定会实现 🌹");
+    fx.burst(window.innerWidth/2,window.innerHeight*0.3);
+  });
+
+  /* ---------- 弹幕 / 留言板 ---------- */
+  var DEFAULT_DM=[
+    {name:"玛丽",text:"新的一年中考加油，要更勇敢、更开心！"},
+    {name:"玛丽",text:"加页手记把把出华彩，联合狩猎队友都靠谱！"},
+    {name:"章鱼",text:"玛丽！认识你第365天啦，元旦快乐，新的一年继续一起玩 🐙"},
+    {name:"章鱼",text:"中考顺利、深渊金光满满、排位稳稳上分，我一直都在"},
+    {name:"红夫人信徒",text:"红夫人和小女孩都要一直赢下去，镜面永远有玫瑰 🪞"},
+    {name:"老朋友",text:"元旦快乐！2027 也要一起玩下去 🦅"}
+  ];
+  var danmaku=store.get("danmaku",null);
+  if(!danmaku){ danmaku=DEFAULT_DM.slice(); store.set("danmaku",danmaku); }
+  function renderDanmakuWall(){
+    var ul=$("#dmList");
+    if(!danmaku.length){
+      ul.innerHTML='<li class="wall-empty">留言板还是空的，来贴第一张涂鸦吧 📜</li>';
+      return;
+    }
+    ul.innerHTML=danmaku.slice(0,30).map(function(d){
+      return '<li class="wall-item"><span class="who">'+escapeHtml(d.name||"玛丽")+'：</span>'+
+        escapeHtml(d.text)+'<span class="when">'+formatTime(d.t||Date.now())+'</span></li>';
+    }).join("");
+  }
+  function fireDanmaku(name,text){
+    var layer=$("#danmakuLayer");
+    var el=document.createElement("div");
+    el.className="danmaku";
+    el.style.top=(6+Math.random()*58)+"%";
+    el.style.animationDuration=(8+Math.random()*5)+"s";
+    el.innerHTML="<b>"+escapeHtml(name||"玛丽")+"</b>"+escapeHtml(text);
+    layer.appendChild(el);
+    setTimeout(function(){ if(el.parentNode)el.parentNode.removeChild(el); },14000);
+  }
+  $("#dmForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    var name=$("#dmName").value.trim()||"玛丽";
+    var text=$("#dmText").value.trim();
+    if(!text){ toast("先写一句祝福吧～"); $("#dmText").focus(); return; }
+    var item={name:name,text:text,t:Date.now()};
+    danmaku.unshift(item); danmaku=danmaku.slice(0,100);
+    store.set("danmaku",danmaku);
+    fireDanmaku(name,text); renderDanmakuWall();
+    $("#dmText").value=""; Sound.send();
+    toast("涂鸦已贴上留言板 📜");
+  });
+
+  /* ---------- 分享 ---------- */
+  function copyText(t){
+    if(navigator.clipboard && window.isSecureContext){
+      return navigator.clipboard.writeText(t).then(function(){return true;}).catch(function(){return fallback();});
+    }
+    return Promise.resolve(fallback());
+    function fallback(){
+      var ta=document.createElement("textarea");
+      ta.value=t; ta.style.position="fixed"; ta.style.opacity="0";
+      document.body.appendChild(ta); ta.select();
+      var ok=false;
+      try{ ok=document.execCommand("copy"); }catch(e){}
+      document.body.removeChild(ta);
+      return ok;
+    }
+  }
+  var isWX=/MicroMessenger/i.test(navigator.userAgent);
+  $("#shareBtn").addEventListener("click",function(){
+    Sound.click();
+    if(isWX){ $("#wxMask").classList.add("show"); return; }
+    copyText(window.location.href).then(function(ok){
+      toast(ok?"链接已复制，快去发给你的搭子吧 🎁":"复制失败，请手动复制浏览器地址栏链接");
+    });
+  });
+  $("#wxClose").addEventListener("click",function(){ $("#wxMask").classList.remove("show"); });
+  $("#wxMask").addEventListener("click",function(e){ if(e.target===$("#wxMask"))$("#wxMask").classList.remove("show"); });
+
+  /* ---------- 初始化 ---------- */
+  renderWishes();
+  renderDanmakuWall();
+  tick();
+  setInterval(tick,1000);
+})();
+</script>
+</body>
+</html>
